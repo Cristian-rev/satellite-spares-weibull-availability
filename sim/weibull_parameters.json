@@ -1,0 +1,37 @@
+{
+ "M1_single_weibull": {
+  "beta": 0.4521,
+  "theta_y": 2607,
+  "src": "Castet & Saleh 2009 JSR / RESS 2010 Eq.2"
+ },
+ "M2_mixture": {
+  "a1": 0.9484,
+  "beta1": 0.2575,
+  "theta1_y": 982100.0,
+  "beta2": 1.997,
+  "theta2_y": 10.2,
+  "src": "Castet & Saleh RESS 95 (2010) 295-300"
+ },
+ "subsystems_RESS2009_Table2": {
+  "gyro": [
+   0.7182,
+   3831
+  ],
+  "thruster_fuel": [
+   0.3375,
+   6206945
+  ],
+  "payload": [
+   0.8874,
+   7983
+  ],
+  "battery": [
+   0.746,
+   7733
+  ],
+  "solar_array_operating": [
+   0.4035,
+   1965868
+  ]
+ }
+}

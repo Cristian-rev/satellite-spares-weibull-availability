@@ -1,0 +1,14 @@
+
+GEO (k=0): baseline = 30.32 h/y  ({'beta': 0.4521, 'theta': 2607, 'U': 15, 'p': 0.95, 'tr': 0.5})
+  tr     [0.25 → 1]      15.19 →    60.43 h/y   range =   45.25  (  149% of baseline)
+  beta   [0.36168 → 0.54252]      49.13 →    18.87 h/y   range =   30.26  (  100% of baseline)
+  theta  [1303.5 → 3910.5]      41.71 →    25.18 h/y   range =   16.53  (   55% of baseline)
+  U      [10 → 20]      37.71 →    25.98 h/y   range =   11.73  (   39% of baseline)
+  p      [0.9 → 0.98]      32.00 →    29.40 h/y   range =    2.60  (    9% of baseline)
+
+LEO plane 22+1: baseline = 78.97 h/y  ({'beta': 0.4521, 'theta': 2607, 'U': 5, 'p': 0.95, 'tr': 0.5})
+  tr     [0.25 → 1]      21.35 →   288.59 h/y   range =  267.24  (  338% of baseline)
+  beta   [0.36168 → 0.54252]     234.93 →    27.30 h/y   range =  207.63  (  263% of baseline)
+  theta  [1303.5 → 3910.5]     144.30 →    57.24 h/y   range =   87.06  (  110% of baseline)
+  U      [3 → 7]     132.64 →    56.41 h/y   range =   76.22  (   97% of baseline)
+  p      [0.9 → 0.98]      87.78 →    75.44 h/y   range =   12.35  (   16% of baseline)
